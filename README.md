@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Mikeishiring
 
-<!--
-**Mikeishiring/Mikeishiring** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hiring in crypto/blockchain infra at [Flashbots](https://flashbots.net). On the side I build small tools that scratch my own itches — mostly around hiring, writing, and design.
 
-Here are some ideas to get you started:
+#### Currently shipping
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[travel-map-with-friends](https://github.com/Mikeishiring/travel-map-with-friends)** — Interactive family travel map; track countries, compete for the crown
+- **[radial-dial](https://github.com/Mikeishiring/radial-dial)** — Hierarchical marking-menu React component; press, draw, release
+- **[broadsheet](https://github.com/Mikeishiring/broadsheet)** — Customizable text-page engine; read, write, and interact modes
+- **[social-graph](https://github.com/Mikeishiring/social-graph)** — 3D temporal Twitter network visualization
+- **[slackbot](https://github.com/Mikeishiring/slackbot)** — Claude-powered counterparty screening for crypto compliance
+- **[design-skill](https://github.com/Mikeishiring/design-skill)** — BenjiStripe: a Claude Code skill for precision developer-luxe UI
+
+#### Reach me
+
+[Twitter](https://twitter.com/mikeishiring) · [Flashbots](https://flashbots.net)
